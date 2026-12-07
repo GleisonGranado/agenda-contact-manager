@@ -1,0 +1,12 @@
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\bin\Debug\net11.0\Agenda.Core.deps.json
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\bin\Debug\net11.0\Agenda.Core.dll
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\bin\Debug\net11.0\Agenda.Core.pdb
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.Core.AssemblyInfoInputs.cache
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.Core.AssemblyInfo.cs
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.Core.csproj.CoreCompileInputs.cache
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.Core.dll
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\refint\Agenda.Core.dll
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.Core.pdb
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\ref\Agenda.Core.dll
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.C.EA78B66A.Up2Date
