@@ -282,6 +282,10 @@ onMounted(() => {
       </section>
     </main>
 
+    <div v-if="feedbackMessage && feedbackType === 'success'" class="feedback-message success" role="status">
+      {{ feedbackMessage }}
+    </div>
+
     <ContactModal :is-open="isContactModalOpen" :loading="savingContact"
       :error-message="feedbackType === 'error' ? feedbackMessage : ''" :contact="selectedContact"
       @close="closeContactModal" @save="handleSaveContact" />
@@ -635,9 +639,20 @@ button {
 
   .brand>span,
   .section-label,
-  .nav-item:not(.active),
+  .nav-item:not(.active) {
+    display: none;
+  }
+
   .nav-item.active {
     font-size: 0;
+    justify-content: center;
+    padding: 12px 0;
+  }
+
+  .nav-item.active span {
+    font-size: 20px;
+    line-height: 1;
+    flex-shrink: 0;
   }
 
   .nav-item {

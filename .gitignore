@@ -1,0 +1,27 @@
+
+# .NET
+**/bin/
+**/obj/
+
+# Banco de dados SQLite
+**/*.db-shm
+**/*.db-wal
+
+# Node.js / Vue
+**/node_modules/
+**/dist/
+
+# Arquivos de ambiente
+.env
+.env.*
+!.env.example
+
+# IDEs
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
