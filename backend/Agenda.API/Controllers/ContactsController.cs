@@ -34,7 +34,7 @@ public class ContactsController(
         }
         catch (KeyNotFoundException)
         {
-            return NotFound(new { message = "Contact not found." });
+            return NotFound(new { message = "Contato não encontrado." });
         }
     }
 
@@ -107,7 +107,7 @@ public class ContactsController(
         }
         catch (KeyNotFoundException)
         {
-            return NotFound(new { message = "Contact not found." });
+            return NotFound(new { message = "Contato não encontrado." });
         }
         catch (InvalidOperationException ex)
         {
@@ -126,7 +126,7 @@ public class ContactsController(
         }
         catch (KeyNotFoundException)
         {
-            return NotFound(new { message = "Contact not found." });
+            return NotFound(new { message = "Contato não encontrado." });
         }
     }
 

@@ -26,7 +26,7 @@ public class ContactService(IContactRepository repository) : IContactService
         email = email.Trim().ToLowerInvariant();
 
         if (await repository.EmailExistsAsync(email))
-            throw new InvalidOperationException("Email is already registered.");
+            throw new InvalidOperationException("Este e-mail já está cadastrado.");
 
         var contact = new Contact(
             name.Trim(),
@@ -51,7 +51,7 @@ public class ContactService(IContactRepository repository) : IContactService
         email = email.Trim().ToLowerInvariant();
 
         if (await repository.EmailExistsAsync(email, id))
-            throw new InvalidOperationException("Email is already registered.");
+            throw new InvalidOperationException("Este e-mail já está cadastrado.");
 
         contact.Update(
             name.Trim(),

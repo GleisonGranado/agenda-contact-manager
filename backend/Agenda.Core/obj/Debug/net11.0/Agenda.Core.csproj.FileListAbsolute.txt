@@ -10,3 +10,4 @@ C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\re
 C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.Core.pdb
 C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\ref\Agenda.Core.dll
 C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.C.EA78B66A.Up2Date
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Core\obj\Debug\net11.0\Agenda.Core.sourcelink.json

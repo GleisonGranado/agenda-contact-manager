@@ -159,3 +159,4 @@ C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Tests\obj\Debug\net11.0\A
 C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Tests\obj\Debug\net11.0\ref\Agenda.Tests.dll
 C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Tests\bin\Debug\net11.0\Castle.Core.dll
 C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Tests\bin\Debug\net11.0\Moq.dll
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Tests\obj\Debug\net11.0\Agenda.Tests.sourcelink.json

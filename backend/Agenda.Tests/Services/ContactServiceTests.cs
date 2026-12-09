@@ -68,7 +68,7 @@ public class ContactServiceTests
             )
         );
 
-        Assert.Equal("Email is already registered.", exception.Message);
+        Assert.Equal("Este e-mail já está cadastrado.", exception.Message);
 
         _repositoryMock.Verify(
             r => r.AddAsync(It.IsAny<Contact>()),

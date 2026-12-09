@@ -16,3 +16,4 @@ C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Infrastructure\obj\Debug\
 C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Infrastructure\obj\Debug\net11.0\Agenda.Infrastructure.pdb
 C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Infrastructure\obj\Debug\net11.0\Agenda.Infrastructure.genruntimeconfig.cache
 C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Infrastructure\obj\Debug\net11.0\ref\Agenda.Infrastructure.dll
+C:\Users\Gleison\agenda-contact-manager\backend\Agenda.Infrastructure\obj\Debug\net11.0\Agenda.Infrastructure.sourcelink.json
